@@ -3503,5 +3503,45 @@
     "last_scan": "2026-12-02T19:39:39.932744",
     "findings_count": 116,
     "scan_type": "auto:ai-projects"
+  },
+  "rommelfs/monster-companion": {
+    "last_scan": "2026-12-03T21:27:05.104919",
+    "findings_count": 20,
+    "scan_type": "auto:ai-projects"
+  },
+  "devesh-aggarwal/pupper-service-dog": {
+    "last_scan": "2026-12-03T21:29:55.318240",
+    "findings_count": 276,
+    "scan_type": "auto:ai-projects"
+  },
+  "chandrakodali/job-radar": {
+    "last_scan": "2026-12-03T21:48:45.620064",
+    "findings_count": 302,
+    "scan_type": "auto:ai-projects"
+  },
+  "DaCruzPDev/rotacertaexpress": {
+    "last_scan": "2026-12-03T21:51:22.815206",
+    "findings_count": 1,
+    "scan_type": "auto:ai-projects"
+  },
+  "leosac/card-encoding-worker": {
+    "last_scan": "2026-12-03T21:56:11.806846",
+    "findings_count": 98,
+    "scan_type": "auto:ai-projects"
+  },
+  "oyen-arange/chatnus2": {
+    "last_scan": "2026-12-03T21:56:37.609602",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "v3rm1/tn-hud-android": {
+    "last_scan": "2026-12-03T22:00:58.711328",
+    "findings_count": 71,
+    "scan_type": "auto:ai-projects"
+  },
+  "nagamine-rgb/studynotes": {
+    "last_scan": "2026-12-03T22:24:07.694123",
+    "findings_count": 226,
+    "scan_type": "auto:ai-projects"
   }
 }
