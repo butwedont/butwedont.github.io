@@ -3593,5 +3593,35 @@
     "last_scan": "2026-12-04T11:58:13.766549",
     "findings_count": 1289,
     "scan_type": "auto:ai-projects"
+  },
+  "L3tum/hf-ui": {
+    "last_scan": "2026-12-06T03:04:11.102699",
+    "findings_count": 155,
+    "scan_type": "auto:ai-projects"
+  },
+  "itrimble/BenchmaXXer": {
+    "last_scan": "2026-12-06T03:27:40.061889",
+    "findings_count": 1,
+    "scan_type": "auto:ai-projects"
+  },
+  "d-bulawa/HomeLab_Dashboard": {
+    "last_scan": "2026-12-06T03:30:39.663735",
+    "findings_count": 2,
+    "scan_type": "auto:ai-projects"
+  },
+  "theluckystrike/ssllabs-tls-engine-info-mcp": {
+    "last_scan": "2026-12-06T03:30:55.839324",
+    "findings_count": 185,
+    "scan_type": "auto:ai-projects"
+  },
+  "pphyjixs/Yipact": {
+    "last_scan": "2026-12-06T03:35:32.850228",
+    "findings_count": 916,
+    "scan_type": "auto:ai-projects"
+  },
+  "ShuiYinMaster/PDPS_TxTools": {
+    "last_scan": "2026-12-06T04:12:23.915028",
+    "findings_count": 2075,
+    "scan_type": "auto:ai-projects"
   }
 }
