@@ -3693,5 +3693,55 @@
     "last_scan": "2026-12-08T11:38:50.325103",
     "findings_count": 6221,
     "scan_type": "auto:ai-projects"
+  },
+  "Adiyasa26/farewell_eal_edc": {
+    "last_scan": "2026-12-09T06:34:34.110707",
+    "findings_count": 1030,
+    "scan_type": "auto:ai-projects"
+  },
+  "yseyrek-stack/kripto-tarama": {
+    "last_scan": "2026-12-09T06:34:51.293416",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "nipuna05/KidLearningGame": {
+    "last_scan": "2026-12-09T06:35:30.229322",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "mrmbnjr/hr1": {
+    "last_scan": "2026-12-09T06:38:53.553303",
+    "findings_count": 13,
+    "scan_type": "auto:ai-projects"
+  },
+  "bnnair/StudyQuestionGenerator": {
+    "last_scan": "2026-12-09T06:39:16.336273",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "vibhudcool/pawcare_2": {
+    "last_scan": "2026-12-09T06:43:03.572949",
+    "findings_count": 431,
+    "scan_type": "auto:ai-projects"
+  },
+  "Shivashankar-Dalawai/daily-stock-analysis": {
+    "last_scan": "2026-12-09T06:44:08.303248",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "Hopeful117/reasoning-router": {
+    "last_scan": "2026-12-09T06:46:52.465812",
+    "findings_count": 723,
+    "scan_type": "auto:ai-projects"
+  },
+  "davidvornholt/keepsake": {
+    "last_scan": "2026-12-09T06:57:11.623886",
+    "findings_count": 202,
+    "scan_type": "auto:ai-projects"
+  },
+  "HammerTime19/intel60": {
+    "last_scan": "2026-12-09T07:32:30.397185",
+    "findings_count": 174,
+    "scan_type": "auto:ai-projects"
   }
 }
