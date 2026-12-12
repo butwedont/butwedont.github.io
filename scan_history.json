@@ -3753,5 +3753,20 @@
     "last_scan": "2026-12-11T15:43:50.875022",
     "findings_count": 23,
     "scan_type": "auto:ai-projects"
+  },
+  "adaixojoao/auction-scanner": {
+    "last_scan": "2026-12-12T11:51:13.427709",
+    "findings_count": 91,
+    "scan_type": "auto:ai-projects"
+  },
+  "MinhHau0747/v-bridge-releases": {
+    "last_scan": "2026-12-12T11:51:16.294268",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "bozhouy/sub2api-meridian": {
+    "last_scan": "2026-12-12T13:02:04.143033",
+    "findings_count": 24630,
+    "scan_type": "auto:ai-projects"
   }
 }
