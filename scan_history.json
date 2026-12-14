@@ -3768,5 +3768,65 @@
     "last_scan": "2026-12-12T13:02:04.143033",
     "findings_count": 24630,
     "scan_type": "auto:ai-projects"
+  },
+  "ShakedBraimok/cucbile": {
+    "last_scan": "2026-12-14T09:54:25.958457",
+    "findings_count": 171,
+    "scan_type": "auto:ai-projects"
+  },
+  "seimillo/quoten-modell": {
+    "last_scan": "2026-12-14T09:55:30.365385",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "jacobdillgenger/ai-news-2026-12-14": {
+    "last_scan": "2026-12-14T09:55:50.135150",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "tariqstudy4-stack/imputation-or-acquisition_eu27_benchmark": {
+    "last_scan": "2026-12-14T09:56:40.680865",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "kwhorne/anna.js": {
+    "last_scan": "2026-12-14T09:58:41.173177",
+    "findings_count": 963,
+    "scan_type": "auto:ai-projects"
+  },
+  "Marzlio/threatfeed-for-wp": {
+    "last_scan": "2026-12-14T10:00:05.213459",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "UrsSchweigert/TheTasteOfCoffee": {
+    "last_scan": "2026-12-14T10:35:57.222098",
+    "findings_count": 1692,
+    "scan_type": "auto:ai-projects"
+  },
+  "Ronalci/BriefDesk": {
+    "last_scan": "2026-12-14T10:38:09.757416",
+    "findings_count": 231,
+    "scan_type": "auto:ai-projects"
+  },
+  "MyDum-bsu/agy-persist": {
+    "last_scan": "2026-12-14T10:38:46.417476",
+    "findings_count": 102,
+    "scan_type": "auto:ai-projects"
+  },
+  "keerthivasan-art/ResumeFit-AI": {
+    "last_scan": "2026-12-14T10:39:13.922686",
+    "findings_count": 204,
+    "scan_type": "auto:ai-projects"
+  },
+  "Aigine/redact-mcp-partner": {
+    "last_scan": "2026-12-14T10:39:37.452008",
+    "findings_count": 167,
+    "scan_type": "auto:ai-projects"
+  },
+  "didactika/file-manager-service": {
+    "last_scan": "2026-12-14T10:52:03.087392",
+    "findings_count": 3646,
+    "scan_type": "auto:ai-projects"
   }
 }
