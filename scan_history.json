@@ -3828,5 +3828,85 @@
     "last_scan": "2026-12-14T10:52:03.087392",
     "findings_count": 3646,
     "scan_type": "auto:ai-projects"
+  },
+  "br41s/bl-site-package": {
+    "last_scan": "2026-12-15T16:02:53.117303",
+    "findings_count": 524,
+    "scan_type": "auto:ai-projects"
+  },
+  "seun-ipaye/frogg-canadian-internships": {
+    "last_scan": "2026-12-15T16:02:59.219292",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "PhaNtoM-GHosT-11101/VANI-iQOO-Builders-Cup": {
+    "last_scan": "2026-12-15T16:07:41.943031",
+    "findings_count": 21,
+    "scan_type": "auto:ai-projects"
+  },
+  "billy-enrizky/baton": {
+    "last_scan": "2026-12-15T16:18:27.216362",
+    "findings_count": 10,
+    "scan_type": "auto:ai-projects"
+  },
+  "heartnathan/kite-agent": {
+    "last_scan": "2026-12-15T16:19:00.353488",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "AbdelrahmanMuhamed/El-Galad": {
+    "last_scan": "2026-12-15T16:21:34.664037",
+    "findings_count": 108,
+    "scan_type": "auto:ai-projects"
+  },
+  "LarynaB/arcanum-wallet-xray": {
+    "last_scan": "2026-12-15T16:21:47.232109",
+    "findings_count": 12,
+    "scan_type": "auto:ai-projects"
+  },
+  "Avdh512/petalwire": {
+    "last_scan": "2026-12-15T16:22:07.224306",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "nuri-com/nuri-wallet": {
+    "last_scan": "2026-12-15T16:40:04.409709",
+    "findings_count": 3039,
+    "scan_type": "auto:ai-projects"
+  },
+  "CodeFu72/phonebridge": {
+    "last_scan": "2026-12-15T16:40:59.447676",
+    "findings_count": 2,
+    "scan_type": "auto:ai-projects"
+  },
+  "ABHISEK45/RowGuard": {
+    "last_scan": "2026-12-15T16:42:04.193142",
+    "findings_count": 351,
+    "scan_type": "auto:ai-projects"
+  },
+  "var-shikhar/design-library": {
+    "last_scan": "2026-12-15T16:45:21.783219",
+    "findings_count": 446,
+    "scan_type": "auto:ai-projects"
+  },
+  "MayankShedge/TravelFit": {
+    "last_scan": "2026-12-15T16:47:17.498923",
+    "findings_count": 351,
+    "scan_type": "auto:ai-projects"
+  },
+  "vexora1710-prog/VISHAL-PHYSIOTHERAPY-CLINIC": {
+    "last_scan": "2026-12-15T16:48:29.497776",
+    "findings_count": 855,
+    "scan_type": "auto:ai-projects"
+  },
+  "WinstonZheng/ai_learning": {
+    "last_scan": "2026-12-15T16:48:52.175113",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "khanhlinh-jnf/agentic-travel-planner": {
+    "last_scan": "2026-12-15T16:53:22.628884",
+    "findings_count": 565,
+    "scan_type": "auto:ai-projects"
   }
 }
