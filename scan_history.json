@@ -3908,5 +3908,85 @@
     "last_scan": "2026-12-15T16:53:22.628884",
     "findings_count": 565,
     "scan_type": "auto:ai-projects"
+  },
+  "sayyydh/ppdb-smart": {
+    "last_scan": "2026-12-17T02:08:41.157547",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "alpeshukani/gold-bot": {
+    "last_scan": "2026-12-17T02:08:55.018491",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "JosephJonathanFernandes/qlint-quizmaster-ide": {
+    "last_scan": "2026-12-17T02:09:44.630634",
+    "findings_count": 7,
+    "scan_type": "auto:ai-projects"
+  },
+  "haleyaacruz-gif/haleyc-systems": {
+    "last_scan": "2026-12-17T02:12:14.325105",
+    "findings_count": 479,
+    "scan_type": "auto:ai-projects"
+  },
+  "TRIMIHI/ai-writing-studio": {
+    "last_scan": "2026-12-17T02:16:58.884426",
+    "findings_count": 409,
+    "scan_type": "auto:ai-projects"
+  },
+  "JWLion/github-pages-demo": {
+    "last_scan": "2026-12-17T02:18:50.598411",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "MichaelSARCIA/incidentlens-mcp": {
+    "last_scan": "2026-12-17T02:20:31.053693",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "thiradet/ofox-davinci-pixelos17": {
+    "last_scan": "2026-12-17T02:21:33.046722",
+    "findings_count": 293,
+    "scan_type": "auto:ai-projects"
+  },
+  "HiepLeHoaiNghia/deciboard": {
+    "last_scan": "2026-12-17T02:33:49.696155",
+    "findings_count": 643,
+    "scan_type": "auto:ai-projects"
+  },
+  "EXELYN404/exelyn-airdrop-agent": {
+    "last_scan": "2026-12-17T02:34:21.466721",
+    "findings_count": 3348,
+    "scan_type": "auto:ai-projects"
+  },
+  "nicovlr/ch-ch-changes": {
+    "last_scan": "2026-12-17T02:35:07.140386",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "upex-galaxy/darye-bunkai-qa-engineering": {
+    "last_scan": "2026-12-17T02:50:51.616862",
+    "findings_count": 1249,
+    "scan_type": "auto:ai-projects"
+  },
+  "exaoneshare-art/LUFFY": {
+    "last_scan": "2026-12-17T02:57:37.549814",
+    "findings_count": 254,
+    "scan_type": "auto:ai-projects"
+  },
+  "hardyjoey123-cyber/tiny-history-studio": {
+    "last_scan": "2026-12-17T03:00:36.024404",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "AMTcapital/post2pages": {
+    "last_scan": "2026-12-17T03:01:01.679208",
+    "findings_count": 804,
+    "scan_type": "auto:ai-projects"
+  },
+  "Fishofriver/lume-chat": {
+    "last_scan": "2026-12-17T03:07:02.594176",
+    "findings_count": 535,
+    "scan_type": "auto:ai-projects"
   }
 }
