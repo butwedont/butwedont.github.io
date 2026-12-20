@@ -4043,5 +4043,70 @@
     "last_scan": "2026-12-19T02:34:46.032158",
     "findings_count": 28,
     "scan_type": "auto:ai-projects"
+  },
+  "jonathanzhangli/bookkeeper": {
+    "last_scan": "2026-12-20T00:35:04.595525",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "avidavidavidavid/anticline": {
+    "last_scan": "2026-12-20T00:43:16.981163",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "pragonrrinsta/pragon-cryopod": {
+    "last_scan": "2026-12-20T00:43:26.630952",
+    "findings_count": 511,
+    "scan_type": "auto:ai-projects"
+  },
+  "QAInsights/jmeter-ai": {
+    "last_scan": "2026-12-20T01:04:33.067056",
+    "findings_count": 4664,
+    "scan_type": "auto:ai-projects"
+  },
+  "vhung-spec/bokin-app-me-va-be": {
+    "last_scan": "2026-12-20T01:11:10.738414",
+    "findings_count": 1013,
+    "scan_type": "auto:ai-projects"
+  },
+  "christian1-malonga/AI_PROJECT": {
+    "last_scan": "2026-12-20T01:11:24.854735",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "Atlas3DSS/unlv-masters-thesis": {
+    "last_scan": "2026-12-20T01:12:29.811628",
+    "findings_count": 2,
+    "scan_type": "auto:ai-projects"
+  },
+  "abduljalilmemon/abduljalilmemon": {
+    "last_scan": "2026-12-20T01:12:34.728840",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "andikatjacobdennis/ClickTrail": {
+    "last_scan": "2026-12-20T01:18:44.276896",
+    "findings_count": 23,
+    "scan_type": "auto:ai-projects"
+  },
+  "Mysios-Labs-inc/atelier": {
+    "last_scan": "2026-12-20T01:21:46.239055",
+    "findings_count": 196,
+    "scan_type": "auto:ai-projects"
+  },
+  "allenkwl/dila-3d-campus": {
+    "last_scan": "2026-12-20T01:22:35.476000",
+    "findings_count": 9,
+    "scan_type": "auto:ai-projects"
+  },
+  "MarcoJunior1/AnotAI": {
+    "last_scan": "2026-12-20T01:25:12.857670",
+    "findings_count": 556,
+    "scan_type": "auto:ai-projects"
+  },
+  "jeffusion/bungee": {
+    "last_scan": "2026-12-20T02:04:31.728522",
+    "findings_count": 3765,
+    "scan_type": "auto:ai-projects"
   }
 }
