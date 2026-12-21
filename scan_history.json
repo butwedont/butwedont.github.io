@@ -4108,5 +4108,35 @@
     "last_scan": "2026-12-20T02:04:31.728522",
     "findings_count": 3765,
     "scan_type": "auto:ai-projects"
+  },
+  "Rohankeshav/agentic-rag-service": {
+    "last_scan": "2026-12-21T00:58:58.583424",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "datadaniklan/AI-Build-Notascripter": {
+    "last_scan": "2026-12-21T00:59:12.763257",
+    "findings_count": 1,
+    "scan_type": "auto:ai-projects"
+  },
+  "lnwsj/SJ88-Ai-Agent-Auto-Cute": {
+    "last_scan": "2026-12-21T01:13:22.507949",
+    "findings_count": 5,
+    "scan_type": "auto:ai-projects"
+  },
+  "SEOWOOSANG/kdt-AIagent-main": {
+    "last_scan": "2026-12-21T01:14:33.349866",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "Luis-Cwk/partitura-pulso-aliento": {
+    "last_scan": "2026-12-21T01:14:45.036911",
+    "findings_count": 97,
+    "scan_type": "auto:ai-projects"
+  },
+  "mojojolite-sketch/mojojolite-sketch.github.io": {
+    "last_scan": "2026-12-21T03:16:05.296623",
+    "findings_count": 582,
+    "scan_type": "auto:ai-projects"
   }
 }
