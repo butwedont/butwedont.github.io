@@ -4138,5 +4138,100 @@
     "last_scan": "2026-12-21T03:16:05.296623",
     "findings_count": 582,
     "scan_type": "auto:ai-projects"
+  },
+  "Saksham914/AI-Data-Analyst-Agent": {
+    "last_scan": "2026-12-22T03:06:48.909453",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "greendinasaur123-bit/Idea_generator": {
+    "last_scan": "2026-12-22T03:06:52.586401",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "iqrarabbas/MDocAgent-FetaTab": {
+    "last_scan": "2026-12-22T03:07:11.960054",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "MertKAYAR/mini-dropbox-bulut": {
+    "last_scan": "2026-12-22T03:07:29.845569",
+    "findings_count": 49,
+    "scan_type": "auto:ai-projects"
+  },
+  "codemuji/flowpilot": {
+    "last_scan": "2026-12-22T03:08:53.083003",
+    "findings_count": 1308,
+    "scan_type": "auto:ai-projects"
+  },
+  "chiefenne/MurmelCraft": {
+    "last_scan": "2026-12-22T03:18:51.115169",
+    "findings_count": 99,
+    "scan_type": "auto:ai-projects"
+  },
+  "trungtn87/zStock": {
+    "last_scan": "2026-12-22T03:19:38.310944",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "Ikkiamonrah/gestion-idees": {
+    "last_scan": "2026-12-22T03:19:54.311501",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "SalumuRamazani/creative-studio-marketplace": {
+    "last_scan": "2026-12-22T03:20:56.792401",
+    "findings_count": 169,
+    "scan_type": "auto:ai-projects"
+  },
+  "arjunkapoorkapadiya-rgb/Skydive-": {
+    "last_scan": "2026-12-22T03:20:58.796464",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "vaibhavpandeyvpz/hooman": {
+    "last_scan": "2026-12-22T03:36:13.916697",
+    "findings_count": 4754,
+    "scan_type": "auto:ai-projects"
+  },
+  "anandsarthak/rag-support-chatbot": {
+    "last_scan": "2026-12-22T03:36:46.709460",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "tajbirhossain/web-nestly": {
+    "last_scan": "2026-12-22T03:39:50.640063",
+    "findings_count": 1281,
+    "scan_type": "auto:ai-projects"
+  },
+  "yfladgit/QuietPulse": {
+    "last_scan": "2026-12-22T03:41:36.170522",
+    "findings_count": 653,
+    "scan_type": "auto:ai-projects"
+  },
+  "gergelyhaga/kormanyablakszimulator": {
+    "last_scan": "2026-12-22T03:42:39.052823",
+    "findings_count": 350,
+    "scan_type": "auto:ai-projects"
+  },
+  "x1BF52/LanLink": {
+    "last_scan": "2026-12-22T03:45:08.605939",
+    "findings_count": 46,
+    "scan_type": "auto:ai-projects"
+  },
+  "usamashaikh13/xplore-interview-scheduler": {
+    "last_scan": "2026-12-22T03:48:05.737095",
+    "findings_count": 654,
+    "scan_type": "auto:ai-projects"
+  },
+  "Athul-Titus/Talent-Search": {
+    "last_scan": "2026-12-22T03:49:30.868224",
+    "findings_count": 540,
+    "scan_type": "auto:ai-projects"
+  },
+  "AperturePrism/AperturePrism-AI-Review": {
+    "last_scan": "2026-12-22T04:15:33.827848",
+    "findings_count": 1330,
+    "scan_type": "auto:ai-projects"
   }
 }
