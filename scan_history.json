@@ -4313,5 +4313,55 @@
     "last_scan": "2026-12-24T07:08:38.188170",
     "findings_count": 29643,
     "scan_type": "auto:ai-projects"
+  },
+  "PeterKruhoffer/SiteGore": {
+    "last_scan": "2026-12-25T02:19:09.753735",
+    "findings_count": 716,
+    "scan_type": "auto:ai-projects"
+  },
+  "scttech/portfolio_analyzer": {
+    "last_scan": "2026-12-25T02:20:18.625494",
+    "findings_count": 294,
+    "scan_type": "auto:ai-projects"
+  },
+  "gokul77898/omilos-Agent-2": {
+    "last_scan": "2026-12-25T02:20:42.163818",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "Fran-co-F/ccrt": {
+    "last_scan": "2026-12-25T02:22:56.637200",
+    "findings_count": 3,
+    "scan_type": "auto:ai-projects"
+  },
+  "sabareeshrao/Mini-Projects": {
+    "last_scan": "2026-12-25T02:35:24.570159",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "simxs05/secure-mvp-playbook": {
+    "last_scan": "2026-12-25T02:43:48.479194",
+    "findings_count": 701,
+    "scan_type": "auto:ai-projects"
+  },
+  "Dicklesworthstone/frankenlife": {
+    "last_scan": "2026-12-25T02:58:25.037918",
+    "findings_count": 332,
+    "scan_type": "auto:ai-projects"
+  },
+  "laboratoriolide/unitedstats-mcp": {
+    "last_scan": "2026-12-25T03:04:02.462489",
+    "findings_count": 1,
+    "scan_type": "auto:ai-projects"
+  },
+  "dtron7th/Barn-IDE": {
+    "last_scan": "2026-12-25T03:06:10.400645",
+    "findings_count": 899,
+    "scan_type": "auto:ai-projects"
+  },
+  "AGhazy94/shukatsu": {
+    "last_scan": "2026-12-25T03:23:01.307334",
+    "findings_count": 559,
+    "scan_type": "auto:ai-projects"
   }
 }
