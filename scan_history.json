@@ -4363,5 +4363,105 @@
     "last_scan": "2026-12-25T03:23:01.307334",
     "findings_count": 559,
     "scan_type": "auto:ai-projects"
+  },
+  "ahnhs1001/antigravity-skills": {
+    "last_scan": "2026-12-26T02:05:05.046029",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "YatharthJangid/twiggy": {
+    "last_scan": "2026-12-26T02:06:52.639305",
+    "findings_count": 979,
+    "scan_type": "auto:ai-projects"
+  },
+  "Shiro291/warnet": {
+    "last_scan": "2026-12-26T02:10:00.313230",
+    "findings_count": 32,
+    "scan_type": "auto:ai-projects"
+  },
+  "amansinghrajput12154/Studify": {
+    "last_scan": "2026-12-26T02:11:39.657104",
+    "findings_count": 979,
+    "scan_type": "auto:ai-projects"
+  },
+  "alliedtrading1-stack/affiliate-coach": {
+    "last_scan": "2026-12-26T02:12:35.967031",
+    "findings_count": 165,
+    "scan_type": "auto:ai-projects"
+  },
+  "mujuks/TikTok-AI": {
+    "last_scan": "2026-12-26T02:14:30.428319",
+    "findings_count": 1431,
+    "scan_type": "auto:ai-projects"
+  },
+  "Netno/Weather-site": {
+    "last_scan": "2026-12-26T02:19:43.718415",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "HermeticOrmus/vibe-proof-skills": {
+    "last_scan": "2026-12-26T02:19:59.193279",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "jjling2011/toolbox": {
+    "last_scan": "2026-12-26T02:21:19.734601",
+    "findings_count": 1,
+    "scan_type": "auto:ai-projects"
+  },
+  "MD220411/Agento": {
+    "last_scan": "2026-12-26T02:21:26.953745",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "faisal2319/gradci": {
+    "last_scan": "2026-12-26T02:22:14.115392",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "ChuangCin/RI_Guide": {
+    "last_scan": "2026-12-26T02:34:52.746283",
+    "findings_count": 2184,
+    "scan_type": "auto:ai-projects"
+  },
+  "njbbaer/simulacra": {
+    "last_scan": "2026-12-26T02:36:37.361803",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "wihimi/nestJs-project-01": {
+    "last_scan": "2026-12-26T02:38:36.444746",
+    "findings_count": 794,
+    "scan_type": "auto:ai-projects"
+  },
+  "mhammaddiranyeng-cell/mcp-lockfile": {
+    "last_scan": "2026-12-26T02:39:10.729761",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "Livuma/livuma-docs": {
+    "last_scan": "2026-12-26T02:39:35.770668",
+    "findings_count": 8,
+    "scan_type": "auto:ai-projects"
+  },
+  "Sheyiyuan/well-laid-plans": {
+    "last_scan": "2026-12-26T02:41:45.632150",
+    "findings_count": 749,
+    "scan_type": "auto:ai-projects"
+  },
+  "LMH-Mikhail/Lagrangian": {
+    "last_scan": "2026-12-26T02:47:12.824074",
+    "findings_count": 513,
+    "scan_type": "auto:ai-projects"
+  },
+  "hexawulf/omarchy-oppacrypt-theme": {
+    "last_scan": "2026-12-26T02:47:34.311361",
+    "findings_count": 0,
+    "scan_type": "auto:ai-projects"
+  },
+  "abgnydn/zero-tvm": {
+    "last_scan": "2026-12-26T03:05:49.589149",
+    "findings_count": 495,
+    "scan_type": "auto:ai-projects"
   }
 }
